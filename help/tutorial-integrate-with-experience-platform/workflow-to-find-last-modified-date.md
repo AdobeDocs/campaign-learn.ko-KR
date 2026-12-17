@@ -1,5 +1,5 @@
 ---
-title: 내보내기 워크플로 만들기(1부) - 수신자 목록에 대해 마지막으로 수정한 날짜를 찾습니다
+title: 내보내기 워크플로우 만들기 - 마지막으로 수정한 날짜 찾기
 description: 내보내기 워크플로 만들기 자습서의 첫 번째 부분에서 Experience Platform 세그먼트에서 만든 수신자 목록에 대해 마지막으로 수정한 날짜를 찾는 워크플로를 만드는 방법을 알아봅니다.
 feature: Data Management, Workflows
 jira: KT-8162
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '123'
-ht-degree: 100%
+source-wordcount: '116'
+ht-degree: 92%
 ---
 # 내보내기 워크플로 만들기(1부) - 수신자 목록에 대해 마지막으로 수정한 날짜를 찾습니다
 

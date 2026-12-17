@@ -1,5 +1,5 @@
 ---
-title: 문서 및 수신자 구독 값을 쿼리합니다.
+title: 문서 및 수신자 구독 값 쿼리
 description: 다양한 타겟팅 및 필터링 차원을 사용하여 데이터를 쿼리하는 방법과 자동화된 콘텐츠 다이제스트 게재을 만드는 사용 사례를 위한 교차를 사용하여 출력을 결합하는 방법을 알아봅니다.
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-8166
@@ -34,10 +34,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '82'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # 문서 및 수신자 구독 값을 쿼리합니다.
 

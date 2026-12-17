@@ -1,5 +1,5 @@
 ---
-title: 관리자 및 개발자를 위한 Adobe Campaign v8을 시작합니다.
+title: 관리자 및 개발자용 Adobe Campaign v8
 description: 이 튜토리얼에서는 Campaign v8의 주요 관리 및 데이터 관리 기능에 대한 개요를 제공합니다. Campaign Standard에서 Campaign v8로 마이그레이션하는 관리자 및 기술 마케터를 대상으로 합니다.
 role: Admin, Developer
 level: Beginner, Experienced
@@ -36,10 +36,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '402'
-ht-degree: 13%
+source-wordcount: '399'
+ht-degree: 16%
 ---
 # 관리자 및 개발자를 위한 시작 튜토리얼
 

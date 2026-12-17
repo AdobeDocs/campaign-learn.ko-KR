@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign 워크플로를 통한 데이터 관리 기본 사항
+title: Adobe Campaign 워크플로우를 통한 데이터 관리
 description: 타겟팅 차원과 작업 테이블의 정의와, Adobe Campaign에서 다양한 데이터 소스 전반에 걸친 데이터를 관리하는 방법을 알아봅니다.
 feature: Data Management
 jira: KT-9505
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '52'
-ht-degree: 100%
+source-wordcount: '50'
+ht-degree: 88%
 ---
 # Adobe Campaign 워크플로를 통한 데이터 관리 기본 사항
 

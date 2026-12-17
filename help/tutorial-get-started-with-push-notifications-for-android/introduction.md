@@ -1,5 +1,5 @@
 ---
-title: Android용 푸시 알림 시작 - 소개
+title: Android 푸시 알림 시작
 description: 이 튜토리얼에서는 Adobe Campaign에서 푸시 알림을 전송하고 Android™ 앱에서 해당 알림을 받는 것과 관련된 단계를 안내합니다.
 feature: Push
 jira: KT-6438
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '331'
-ht-degree: 100%
+source-wordcount: '329'
+ht-degree: 98%
 ---
 # Android용 푸시 알림 시작 - 소개
 

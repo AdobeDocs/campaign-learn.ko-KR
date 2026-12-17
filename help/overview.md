@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign v8 클라이언트 콘솔 튜토리얼
+title: Campaign v8 튜토리얼
 description: Adobe Campaign은 크로스채널 고객 경험을 디자인할 수 있는 플랫폼을 제공하며 시각적 캠페인 오케스트레이션, 실시간 상호 작용 관리 및 크로스채널 실행 환경을 제공합니다. 이 사용 안내서에는 Adobe Campaign V8 클라이언트 콘솔의 다양한 기능과 성능에 대한 비디오 및 튜토리얼이 포함되어 있습니다.
 sub-product: Campaign V8
 feature: Overview
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Customer experience
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 100%
+source-wordcount: '470'
+ht-degree: 99%
 ---
 # Adobe Campaign v8 클라이언트 콘솔 튜토리얼
 

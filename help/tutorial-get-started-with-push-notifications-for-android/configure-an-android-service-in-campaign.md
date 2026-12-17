@@ -1,5 +1,5 @@
 ---
-title: Campaign에서 Android™ 서비스 구성 및 Android™ 모바일 애플리케이션 만들기
+title: Campaign에서 ™ 서비스 구성
 description: Campaign에서 Android™ 서비스를 구성하고 Android™ 모바일 애플리케이션을 만드는 방법을 알아봅니다.
 feature: Push
 jira: KT-7965
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '89'
-ht-degree: 100%
+source-wordcount: '83'
+ht-degree: 92%
 ---
 # Campaign에서 [!DNL Android™] 서비스를 구성하고 [!DNL Android™] 모바일 애플리케이션을 만듭니다.
 

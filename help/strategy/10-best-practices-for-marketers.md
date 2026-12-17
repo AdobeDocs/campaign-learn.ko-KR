@@ -1,5 +1,5 @@
 ---
-title: 마케터를 위한 Adobe Campaign 성공 모범 사례 10가지
+title: 마케터를 위한 Adobe Campaign 성공 사례 10가지
 description: Adobe Campaign 실무자가 디지털 소비자 변화와 보다 우수한 고객 경험 제공을 시작하고 가속화하는 데 도움이 되는 10가지 모범 사례를 알아봅니다.
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # 마케터를 위한 [!DNL Adobe Campaign] 성공 모범 사례 10가지
 

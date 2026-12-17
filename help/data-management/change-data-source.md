@@ -1,5 +1,5 @@
 ---
-title: 데이터 소스 변경
+title: 데이터 Source 변경
 description: '[데이터 소스 변경] 활동을 사용하여 워크플로 작업 테이블의 데이터 소스를 변경함으로써 FDA, FFDA, 로컬 데이터베이스 등 다양한 데이터 소스 전체에 걸쳐 데이터를 유연하게 관리하는 방법을 알아봅니다.'
 feature: Data Management
 jira: KT-8379
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '74'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # 데이터 소스 변경
 

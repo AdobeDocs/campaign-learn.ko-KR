@@ -1,5 +1,5 @@
 ---
-title: 이메일 ROI를 극대화하고 구독자 재참여를 위한 모범 사례를 알아봅니다.
+title: 이메일 ROI 극대화 및 구독자 재참여 개선
 description: 이메일 ROI를 극대화하는 방법과 구독자 재참여를 위한 모범 사례를 알아봅니다. 구독자 참여를 향상시키고 이메일 캠페인의 전반적인 성공을 파악하는 전략을 살펴봅니다.
 solution: Campaign
 role: User
@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '1474'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # 구독자 재참여를 위한 이메일 ROI 및 모범 사례

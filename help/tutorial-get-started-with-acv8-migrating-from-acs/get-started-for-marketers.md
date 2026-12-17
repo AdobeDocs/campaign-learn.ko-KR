@@ -1,5 +1,5 @@
 ---
-title: 마케터를 위한 Adobe Campaign v8 시작
+title: 마케팅 담당자를 위한 Adobe Campaign v8 시작
 description: 이 튜토리얼에서는 Campaign v8의 주요 기능에 대한 개요를 제공합니다. Campaign Standard에서 Campaign v8로 마이그레이션하는 마케터를 위한 것입니다.
 role: User
 level: Beginner, Experienced
@@ -34,7 +34,7 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '2866'
 ht-degree: 13%

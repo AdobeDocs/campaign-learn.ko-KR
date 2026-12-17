@@ -1,5 +1,5 @@
 ---
-title: Adobe Experience Platform에서 캠페인 로그 스키마 및 데이터 세트 만들기
+title: 캠페인 로그 스키마 및 데이터 세트 만들기
 description: Campaign 로그 데이터를 Platform에 수집하는 데 사용할 수 있는 Adobe Experience Platform에서 스키마 및 데이터 세트를 만드는 방법을 알아봅니다.
 feature: Data Management
 jira: KT-8161
@@ -28,10 +28,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '68'
-ht-degree: 100%
+source-wordcount: '63'
+ht-degree: 90%
 ---
 # Adobe Experience Platform에서 캠페인 로그 스키마 및 데이터 세트 만들기
 
