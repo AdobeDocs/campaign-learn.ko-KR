@@ -1,5 +1,5 @@
 ---
-title: 승인 및 유효성 검사 워크플로 만들기 - 소개
+title: 승인 및 유효성 검사 워크플로우 만들기 - 소개
 description: 다양한 승인 유효성 검사 워크플로를 구성하는 방법을 알아봅니다.
 feature: Workflows, Approvals
 doc-type: feature video
@@ -31,10 +31,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '267'
-ht-degree: 100%
+ht-degree: 97%
 ---
 # 승인 및 유효성 검사 워크플로 만들기 - 소개
 

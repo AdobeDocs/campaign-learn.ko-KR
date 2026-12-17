@@ -1,5 +1,5 @@
 ---
-title: 스키마 만들고 확장하기
+title: 스키마 만들기 및 확장
 description: 스키마를 만드는 방법과 기존 스키마를 확장하는 방법을 알아봅니다.
 feature: Data Management
 jira: KT-7975
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '36'
-ht-degree: 100%
+ht-degree: 86%
 ---
 # 스키마 만들고 확장하기
 

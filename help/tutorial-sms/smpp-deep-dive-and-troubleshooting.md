@@ -28,13 +28,13 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '52'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # SMPP 프로토콜 심층 분석 및 문제 해결
 
 SMPP 연결 설정 방법과 SMPP가 PDU를 통해 데이터를 교환하는 방법을 알아봅니다. 문제 해결 방법을 이해합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453418?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/346489?quality=12&learn=on){transcript=true}

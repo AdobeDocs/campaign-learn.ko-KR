@@ -1,5 +1,5 @@
 ---
-title: AMP를 사용하여 대화형 이메일 콘텐츠 디자인하기
+title: AMP를 사용하여 인터랙티브한 이메일 콘텐츠 디자인
 description: AMP 형식으로 이메일 콘텐츠를 구성하는 방법을 알아봅니다.
 feature: Email, Email Design
 jira: KT-7946
@@ -33,10 +33,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '109'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # AMP로 대화형 이메일 콘텐츠 정의하기
 
@@ -46,6 +46,6 @@ AMP for Email은 개발자가 동적인 대화형 이메일을 만들 수 있는
 
 아래 비디오에서는 Adobe Campaign에서 AMP를 활성화하는 방법을 설명하고 사용 사례를 소개합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/36393?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on){transcript=true}
 
 자세한 내용은 [제품 설명서](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/sending-emails/defining-interactive-content.html?lang=ko#about-amp-for-email)를 참조하세요.

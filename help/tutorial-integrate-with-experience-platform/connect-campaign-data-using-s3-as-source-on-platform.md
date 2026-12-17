@@ -1,5 +1,5 @@
 ---
-title: Adobe Experience Platform에서 S3를 소스로 사용하여 Campaign 데이터 연결
+title: Adobe Experience Platform에서 Campaign 데이터를 S3와 연결
 description: Experience Platform의 소스 커넥터를 사용하여 데이터를 수집하여 내보낸 캠페인 로그로 프로필 데이터를 업데이트하는 방법을 알아봅니다.
 feature: Data Management
 jira: KT-8159
@@ -28,13 +28,13 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '64'
-ht-degree: 100%
+source-wordcount: '62'
+ht-degree: 85%
 ---
 # Adobe Experience Platform에서 S3를 소스로 사용하여 Campaign 데이터 연결
 
 Experience Platform의 소스 커넥터를 사용하여 데이터를 수집하여 내보낸 캠페인 로그로 프로필 데이터를 업데이트하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452032?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336642?quality=12&learn=on){transcript=true}

@@ -29,13 +29,13 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '50'
-ht-degree: 100%
+ht-degree: 96%
 ---
 # 데이터 복제
 
 Adobe Campaign V8에서 사용하는 데이터베이스, 데이터를 복제하는 이유, 복제하는 데이터의 기준 및 복제 프로세스의 작동 방식을 이해합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3416867?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334460?quality=12&learn=on){transcript=true}

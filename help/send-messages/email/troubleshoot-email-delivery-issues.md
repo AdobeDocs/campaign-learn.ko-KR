@@ -30,16 +30,16 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '42'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # 이메일 게재 문제 해결
 
 Campaign에서 이메일 게재 문제를 해결하는 방법을 배웁니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426605?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334907?quality=12&learn=on){transcript=true}
 
 ## 추가 리소스
 

@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign v8 클라이언트 콘솔 사용자 인터페이스 살펴보기
+title: Adobe Campaign v8 사용자 인터페이스 살펴보기
 description: Adobe Campaign V8 사용자 인터페이스와 기본 기능을 탐색하는 방법에 대해 알아봅니다.
 feature: Overview
 jira: KT-7828
@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '48'
-ht-degree: 100%
+source-wordcount: '46'
+ht-degree: 84%
 ---
 # Adobe Campaign v8 클라이언트 콘솔 사용자 인터페이스 살펴보기
 
 Adobe Campaign V8 사용자 인터페이스와 기본 기능을 탐색하는 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426440?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334496?quality=12&learn=on){transcript=true}

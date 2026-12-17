@@ -1,5 +1,5 @@
 ---
-title: Campaign에서 Experience Manager 이메일 게재를 동기화하고 보내기
+title: Experience Manager 게재 동기화 및 보내기
 description: Experience Manager에서 만든 뉴스레터를 Campaign에서 테스트하고 보내는 방법을 알아봅니다.
 feature: Experience Manager Integration
 jira: KT-9606
@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '50'
-ht-degree: 100%
+source-wordcount: '48'
+ht-degree: 85%
 ---
 # Campaign에서 Experience Manager 이메일 게재를 동기화하고 보내기
 
 Experience Manager에서 만든 뉴스레터를 Campaign에서 테스트하고 보내는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3444755?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340151?quality=12&learn=on){transcript=true}

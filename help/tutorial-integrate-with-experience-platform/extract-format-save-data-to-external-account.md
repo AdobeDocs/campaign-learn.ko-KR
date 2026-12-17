@@ -1,5 +1,5 @@
 ---
-title: 내보내기 워크플로 생성(2부) - 외부 계정에 데이터 추출, 포맷, 저장
+title: 내보내기 워크플로우 만들기 - 데이터 추출 및 저장
 description: 내보내기 워크플로 만들기 자습서의 두 번째 부분에서 내보낼 데이터의 형식을 지정하는 방법과 데이터를 외부 계정에 저장하는 방법을 알아봅니다.
 feature: Data Management, Workflows
 jira: KT-8160
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 100%
+source-wordcount: '87'
+ht-degree: 90%
 ---
 # 내보내기 워크플로 만들기(2부): 외부 계정에 데이터 추출, 서식 지정, 저장
 

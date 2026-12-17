@@ -26,16 +26,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '43'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # 설문 조사 만들기
 
 Adobe Campaign Classic에서 설문 조사를 만드는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3448080/?captions=kor&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3415810/?learn=on){transcript=true}
 
 >[!NOTE]
 >이 비디오는 Campaign Classic V7 UI에서 녹화한 것이지만 Campaign V8에도 유효합니다.

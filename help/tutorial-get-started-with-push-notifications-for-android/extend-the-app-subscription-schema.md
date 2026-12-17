@@ -1,5 +1,5 @@
 ---
-title: 앱 구독 스키마를 확장하여 푸시 알림 개인화
+title: 앱 구독 스키마 확장
 description: Campaign에서 모바일 앱으로부터 받은 개인화 값을 저장할 수 있도록 앱 구독 스키마를 확장하는 방법을 알아보십시오.
 feature: Push, Schema Extension
 jira: KT-7967
@@ -39,16 +39,16 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '71'
-ht-degree: 100%
+source-wordcount: '67'
+ht-degree: 92%
 ---
 # [!UICONTROL app subscription] 스키마를 확장하여 푸시 알림 개인화
 
 [!DNL Campaign]에서 모바일 앱으로부터 받은 개인화 값을 저장할 수 있도록 [!UICONTROL app subscription] 스키마를 확장하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3445559?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/327306?quality=12&learn=on){transcript=true}
 
 **다음 단계**
 

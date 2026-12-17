@@ -1,5 +1,5 @@
 ---
-title: Campaign Standard에서 마이그레이션한 후 Adobe Campaign v8 시작 - 개요
+title: Campaign Standard에서 Adobe Campaign v8 마이그레이션
 description: 이 튜토리얼에서는 새로운 Campaign v8 애플리케이션을 시작하는 데 필요한 단계를 안내합니다.
 team: TM
 role: User, Admin, Developer
@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '197'
+source-wordcount: '192'
 ht-degree: 7%
 ---
 # Campaign Standard에서 마이그레이션한 후 Adobe Campaign v8 시작 - 개요

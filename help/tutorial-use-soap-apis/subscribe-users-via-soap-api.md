@@ -24,15 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '51'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # SOAP API를 통해 사용자 구독
 
 뉴스레터 서비스를 만들고 수신자에게 SOAP API 호출을 사용하여 구독하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446024?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336538?quality=12&learn=on){transcript=true}
 
 계속: [4단계 - 워크플로](/help/tutorial-use-soap-apis/create-article-alert-delivery-overview.md)로 컨텐츠 다이제스트 만들기

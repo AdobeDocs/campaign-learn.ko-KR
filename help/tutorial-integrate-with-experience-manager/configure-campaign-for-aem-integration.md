@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '60'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Experience Manager 통합을 위한 Campaign 구성
 
 Experience Manager와 Campaign 간 통합을 설정하는 방법을 알아봅니다. 확인해야 하는 중요한 설정과 피해야 하는 &#39;실수&#39; 등을 살펴봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3445903?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340121?quality=12&learn=on){transcript=true}

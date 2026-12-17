@@ -1,5 +1,5 @@
 ---
-title: 워크플로 내에 승인 프로세스 만들기
+title: 워크플로우 내에 승인 프로세스 만들기
 description: 워크플로 내에 승인 프로세스를 만들어 게재를 시작하기 전에 타겟팅 선택 논리를 검토 및 승인하는 방법을 알아봅니다.
 feature: Workflows, Approvals
 jira: KT-9340
@@ -29,13 +29,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '66'
-ht-degree: 100%
+ht-degree: 89%
 ---
 # 워크플로 내에 승인 프로세스 만들기
 
 워크플로 내에 승인 프로세스를 만들어 게재를 시작하기 전에 타겟팅 선택 논리를 검토 및 승인하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3442041?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338830?quality=12&learn=on){transcript=true}

@@ -1,5 +1,5 @@
 ---
-title: 임시 이메일 게재 템플릿 배포
+title: 애드혹 이메일 전송 템플릿 배포
 description: 임시 이메일 게재 템플릿을 배포하는 방법을 알아보고 이메일 게재와 게재 워크플로의 차이점을 이해합니다.
 feature: Delivery Templates
 jira: KT-7963
@@ -25,13 +25,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '61'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # 즉석 이메일 게재 템플릿 배포 {#deploying-delivery-templates}
 
 이 비디오에서는 즉석 이메일 게재 템플릿을 배포하는 방법을 알아보고 이메일 게재와 게재 워크플로의 차이점을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3444964?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12&learn=on){transcript=true}

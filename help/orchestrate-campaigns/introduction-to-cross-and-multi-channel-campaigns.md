@@ -1,5 +1,5 @@
 ---
-title: 멀티채널 및 크로스 채널 캠페인 소개
+title: 멀티채널 및 크로스채널 캠페인 소개
 description: 다중 채널과 크로스 채널 캠페인의 차이점과 사용 사례를 살펴봅니다.
 feature: Workflows
 jira: KT-7796
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '44'
-ht-degree: 100%
+ht-degree: 81%
 ---
 # 멀티채널 및 크로스 채널 캠페인 소개
 

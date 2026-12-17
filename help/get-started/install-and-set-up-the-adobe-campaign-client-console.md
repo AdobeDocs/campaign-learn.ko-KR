@@ -29,13 +29,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '78'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Adobe Campaign 클라이언트 콘솔 설치 및 설정
 
 다음 비디오에서는 Adobe Campaign 클라이언트 콘솔의 다운로드 및 설치, 여러 환경에 대한 연결 만들기 및 관리와 Adobe Campaign 클라이언트 콘솔에 대한 액세스를 확인하는 방법에 대해 설명합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449888?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335375?quality=12&learn=on){transcript=true}

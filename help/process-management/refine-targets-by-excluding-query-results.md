@@ -32,13 +32,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '62'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # 쿼리 결과를 제외하여 대상 세분화하기
 
 워크플로에 표준 제외를 적용하여 대상을 세분화하는 방법을 알아봅니다. 미리 정의된 필터를 만들고 워크플로의 문제를 해결하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452940?captions=kor&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335609?quality=12&learn=on){transcript=true}
